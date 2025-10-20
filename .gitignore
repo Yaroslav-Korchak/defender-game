@@ -85,3 +85,6 @@ typings/
 
 # DynamoDB Local files
 .dynamodb/
+
+# Файлы и каталоги, создаваемые при сборке
+/dist
